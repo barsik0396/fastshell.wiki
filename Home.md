@@ -1,1 +1,1 @@
-Welcome to the fastshell wiki!
+Docs: https://barsik0396.github.io/fastshell/docs
